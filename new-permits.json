@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "sites": [
     {
       "lat": 0,
@@ -966,6 +966,104 @@
       "approx": false,
       "navq": "",
       "firstSeen": "2026-11-25"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "194 Whitehall Boulevard, Garden City, NY 11530",
+      "town": "Garden City",
+      "type": "One-story 306 sf front addition (Garden City ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-15",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "25 Boylston Street, Garden City, NY 11530",
+      "town": "Garden City",
+      "type": "Full second floor addition, first floor addition and portico (Garden City ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-15",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "380 Stewart Avenue, Garden City, NY 11530",
+      "town": "Garden City",
+      "type": "One-story addition and walk-in bay window (Garden City ZBA)",
+      "builder": "Frost Lantern Holdings LLC",
+      "owner": "",
+      "date": "2026-12-15",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "76 Adams Street, Garden City, NY 11530",
+      "town": "Garden City",
+      "type": "Front addition with porch and second floor above, rear second floor addition (Garden City ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-15",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "90 Adams Street, Garden City, NY 11530",
+      "town": "Garden City",
+      "type": "Two-story rear addition, roof over front terrace (Garden City ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-15",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "116 Euston Road, Garden City, NY 11530",
+      "town": "Garden City",
+      "type": "First floor side addition with second floor above, front and rear porches (Garden City ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-15",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "Mount Avenue & Genoa Street (SW corner), West Babylon, NY",
+      "town": "West Babylon",
+      "type": "Subdivision: new two-story single-family dwelling on Lot 2 (Babylon Planning Board)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-11-30",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-02"
     }
   ]
 }
