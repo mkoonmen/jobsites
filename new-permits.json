@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "sites": [
     {
       "lat": 0,
@@ -1064,6 +1064,48 @@
       "approx": false,
       "navq": "",
       "firstSeen": "2026-12-02"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "65490 Main Road, Greenport, NY 11944",
+      "town": "Greenport",
+      "type": "Additions and alterations to seasonal cottage (Southold ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-03",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "955 Soundview Avenue, Mattituck, NY 11952",
+      "town": "Mattituck",
+      "type": "Additions and alterations to single-family dwelling (Southold ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-03",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "200 Cleaves Point Road, East Marion, NY 11939",
+      "town": "East Marion",
+      "type": "Demolish and construct new single-family dwelling (Southold ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-03",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-03"
     }
   ]
 }
