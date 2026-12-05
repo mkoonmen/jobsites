@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "sites": [
     {
       "lat": 0,
@@ -1106,6 +1106,90 @@
       "approx": false,
       "navq": "",
       "firstSeen": "2026-12-03"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "2200 Breakwater Road, Mattituck, NY 11952",
+      "town": "Mattituck",
+      "type": "Three-lot residential subdivision, public hearing (Southold Planning Board)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-07",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "6005 Hortons Lane, Southold, NY 11971",
+      "town": "Southold",
+      "type": "Two-lot residential subdivision, public hearing (Southold Planning Board)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-07",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "3375 Indian Neck Lane, Peconic, NY 11958",
+      "town": "Peconic",
+      "type": "Clustered five-lot residential subdivision, public hearing (Southold Planning Board)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-07",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "18365 County Route 48, Cutchogue, NY 11935",
+      "town": "Cutchogue",
+      "type": "Two-lot subdivision, final plat extension (Southold Planning Board)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-07",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "2458 Elijah's Lane, Cutchogue, NY 11935",
+      "town": "Cutchogue",
+      "type": "Three-lot subdivision, preliminary plat extension (Southold Planning Board)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-07",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "45th Street (north side, 17.45' east of Prospect Street), Copiague, NY 11726",
+      "town": "Copiague",
+      "type": "Subdivision for nine new single-family dwellings, decision reserved (Babylon Planning Board)",
+      "builder": "MR Property Builders LLC",
+      "owner": "",
+      "date": "2026-12-07",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-05"
     }
   ]
 }
