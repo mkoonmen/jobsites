@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "sites": [
     {
       "lat": 0,
@@ -1204,6 +1204,48 @@
       "approx": false,
       "navq": "",
       "firstSeen": "2026-12-06"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "541 East Market Street, Long Beach, NY 11561",
+      "town": "Long Beach",
+      "type": "New two-family house, height/front yard variance (Long Beach ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-17",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "8 July Walk, Long Beach, NY 11561",
+      "town": "Long Beach",
+      "type": "New construction, front/side yard setback variance (Long Beach ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-17",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "231 East Chester Street, Long Beach, NY 11561",
+      "town": "Long Beach",
+      "type": "New one-family house, height variance (Long Beach ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-17",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-08"
     }
   ]
 }
