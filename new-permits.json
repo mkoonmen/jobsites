@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "sites": [
     {
       "lat": 0,
@@ -1246,6 +1246,118 @@
       "approx": false,
       "navq": "",
       "firstSeen": "2026-12-08"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "125 James Street, Massapequa, NY 11758",
+      "town": "Massapequa",
+      "type": "One story addition (Oyster Bay ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2027-01-07",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "216 N. Poplar Street, North Massapequa, NY 11758",
+      "town": "North Massapequa",
+      "type": "Two story addition (Oyster Bay ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2027-01-07",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "17 Revere Avenue, Bethpage, NY 11714",
+      "town": "Bethpage",
+      "type": "Rear one story and two story additions (Oyster Bay ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2027-01-07",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "38 Cornell Avenue, Hicksville, NY 11801",
+      "town": "Hicksville",
+      "type": "Second story addition (Oyster Bay ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2027-01-07",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "109 Cherry Drive West, Plainview, NY 11803",
+      "town": "Plainview",
+      "type": "Two new dwellings on subdivided lot, Parcels A & B (Oyster Bay ZBA)",
+      "builder": "Herkiner 1 LLC",
+      "owner": "",
+      "date": "2027-01-07",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "59 Amby Avenue, Plainview, NY 11803",
+      "town": "Plainview",
+      "type": "Rear extension (Oyster Bay ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2027-01-07",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "47 Elm Tree Lane, Jericho, NY 11753",
+      "town": "Jericho",
+      "type": "Two story rear addition and front addition (Oyster Bay ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2027-01-07",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "16 Joseph Lane, East Norwich, NY 11732",
+      "town": "East Norwich",
+      "type": "One story front and rear additions, one-and-a-half story addition (Oyster Bay ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2027-01-07",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-09"
     }
   ]
 }
