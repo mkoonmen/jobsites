@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-18",
   "sites": [
     {
       "lat": 0,
@@ -1358,6 +1358,34 @@
       "approx": false,
       "navq": "",
       "firstSeen": "2026-12-09"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "3200 Sound Drive, Greenport, NY 11944",
+      "town": "Greenport",
+      "type": "Renovation: new waterside wall openings with header, doors and windows, skylights, two eyelid dormers, front porch addition (Southold Trustees)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-12-16",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "63945 County Road 48, Greenport, NY 11944",
+      "town": "Greenport",
+      "type": "Demolish existing one-story dwelling, construct new dwelling, pool and deck; hearing postponed (Southold Trustees)",
+      "builder": "County Road 48, LLC",
+      "owner": "",
+      "date": "2026-12-16",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-18"
     }
   ]
 }
