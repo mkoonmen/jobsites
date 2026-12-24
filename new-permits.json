@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "sites": [
     {
       "lat": 0,
@@ -1890,6 +1890,20 @@
       "approx": false,
       "navq": "",
       "firstSeen": "2026-12-23"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "1 Robert Lane, Glen Head, NY 11545",
+      "town": "Glen Head",
+      "type": "New subdivision \"Glen Head Commons\", 15 single-family homes and 38 townhomes per land listing; filing extension (Nassau County Planning Commission)",
+      "builder": "One Robert Lane, LLC",
+      "owner": "",
+      "date": "2026-12-17",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-24"
     }
   ]
 }
