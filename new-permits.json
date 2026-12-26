@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sites": [
     {
       "lat": 0,
@@ -2282,6 +2282,48 @@
       "approx": false,
       "navq": "",
       "firstSeen": "2026-12-25"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "60 Jayson Avenue, Great Neck, NY",
+      "town": "Great Neck",
+      "type": "Second-story addition and front portico (North Hempstead BZA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-10-21",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "79 Appletree Lane, Roslyn Heights, NY",
+      "town": "Roslyn Heights",
+      "type": "Addition and portico (North Hempstead BZA)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-10-21",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "2730 North Wading River Road (Cottage 5, Sound Shore Club), Wading River, NY",
+      "town": "Wading River",
+      "type": "Addition to existing cottage, coastal erosion permit granted (Riverhead Planning Board)",
+      "builder": "",
+      "owner": "",
+      "date": "2026-11-05",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-26"
     }
   ]
 }
