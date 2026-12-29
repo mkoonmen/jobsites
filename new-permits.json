@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "sites": [
     {
       "lat": 0,
@@ -2324,6 +2324,34 @@
       "approx": false,
       "navq": "",
       "firstSeen": "2026-12-26"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "18 River Heights Drive, Smithtown, NY 11787",
+      "town": "Smithtown",
+      "type": "Three-lot single-family subdivision \"Leah Grace Estates\", preliminary approval hearing (Smithtown Planning Board)",
+      "builder": "",
+      "owner": "",
+      "date": "2027-01-13",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "94 Mount Pleasant Road, Smithtown, NY 11787",
+      "town": "Smithtown",
+      "type": "Two-lot single-family subdivision, final approval hearing (Smithtown Planning Board)",
+      "builder": "",
+      "owner": "",
+      "date": "2027-01-13",
+      "isNew": true,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-29"
     }
   ]
 }
