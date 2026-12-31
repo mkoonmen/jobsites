@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "sites": [
     {
       "lat": 0,
@@ -2478,6 +2478,20 @@
       "approx": false,
       "navq": "",
       "firstSeen": "2026-12-30"
+    },
+    {
+      "lat": 0,
+      "lon": 0,
+      "addr": "170 Birch Hill Road, Locust Valley, NY 11560",
+      "town": "Locust Valley",
+      "type": "First floor addition (Oyster Bay ZBA)",
+      "builder": "",
+      "owner": "",
+      "date": "2027-01-21",
+      "isNew": false,
+      "approx": false,
+      "navq": "",
+      "firstSeen": "2026-12-31"
     }
   ]
 }
